@@ -3,7 +3,7 @@
 
 ldap is a protocol used my network applications, such as email, to look up information. LDAP is mostly used by medium-to-large organi­zations. If you belong to one that has an LDAP server, you can use it to look up contact info and the like. 
 
-### **What are the advantages?**
+### **What are the advantages of ldap?**
 
 * Your organization can be consolidated into a central repository
 * Is easily distributed across multiple servers
